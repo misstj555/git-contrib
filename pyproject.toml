@@ -1,0 +1,28 @@
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "git-contrib"
+version = "0.2.0"
+description = "A Git command-line tool for exploring developer contributions across an application."
+authors = [
+    { name = "Tyra A Buadoo", email = "bcreative.43@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+keywords = [
+    "git",
+    "developer-tools",
+    "contribution-analysis",
+    "code-history",
+    "cli"
+]
+
+[project.scripts]
+git-contrib = "git_contrib.cli:main"
+
+[tool.setuptools]
+packages = ["git_contrib"]
